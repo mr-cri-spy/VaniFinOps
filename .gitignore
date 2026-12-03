@@ -1,0 +1,19 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock.orig
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# ClickHouse / Redis local data (mounted via named volumes, but ignore stray dumps)
+*.clickhouse
+dump.rdb
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
