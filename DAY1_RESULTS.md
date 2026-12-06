@@ -1,4 +1,5 @@
 
+
 # Day 1 — verification results
 
 Run on the real ClickHouse engine (embedded via `chdb`, ClickHouse 24.x), 50
